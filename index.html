@@ -6,8 +6,10 @@
     <title>Business Banking - Business Banking Solution</title>
 
     <link rel="stylesheet" href="style.css" />
-
-    <!-- Favicon -->
+    <script
+      src="https://kit.fontawesome.com/42c74a268e.js"
+      crossorigin="anonymous"
+    ></script>
     <link
       rel="apple-touch-icon"
       sizes="180x180"
@@ -37,7 +39,6 @@
 
     <link rel="manifest" href="site.webmanifest" />
 
-    <!-- Bootstrap -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -49,12 +50,33 @@
       }
     </style>
   </head>
-
   <body>
-    <!-- ================= HEADER ================= -->
+    <!-- <div class="modal fade" id="cashbackModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="modal"
+          ></button>
 
+          <img src="media/images/cashback.jpeg" alt="Cashback" class="modal-image" />
+
+          <div class="modal-body p-2 px-4 ms-lg-2">
+            <h2 class="modal-title fw-semibold">Cashback with every POS transaction</h2>
+
+            <p class="modal-text fs-5">
+              Get up to ₦5 back on transfers and 12% back on POS payments just
+              for transacting. Valid for POS owners only.
+            </p>
+
+            <button class="learn-btn">Learn how to earn</button>
+          </div>
+        </div>
+      </div>
+    </div> -->
+    <!-- ================= HEADER ================= -->
     <header class="header-fixed">
-      <!-- Policy Bar -->
       <section class="policy d-flex justify-content-center align-items-center">
         <div class="policy-one">
           <p class="web mb-0">
@@ -73,9 +95,11 @@
           </div>
         </div>
       </section>
-
-      <!-- Navbar -->
-      <nav class="barnav navbar navbar-expand-lg">
+      <div class="top-bar">
+        <div class="bus-bar">Business</div>
+        <div class="per-bar">Personal</div>
+      </div>
+      <nav class="barnav navbar navbar-expand-lg d-sm-flex">
         <div class="container">
           <div class="d-flex align-items-center">
             <a class="navbar-brand d-flex align-items-center mb-0" href="#">
@@ -85,20 +109,433 @@
                 class="img-moni"
               />
 
-              <span class="ms-2 fw-semibold"> Business </span>
+              <span
+                class="business text-light ms-4 fs-6 fw-normal py-2 px-3 rounded-pill"
+              >
+                Business
+              </span>
             </a>
 
-            <a href="#" class="pers ms-4"> Personal </a>
+            <a href="#" class="pers py-2 px-3 fw-normal fs-6 rounded-pill">
+              Personal
+            </a>
+          </div>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="link-bar collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <!-- ================= MOBILE PRODUCTS ================= -->
+              <li class="comm nav-item mobile-product">
+                <a
+                  class="nav-link d-flex justify-content-between align-items-center"
+                  data-bs-toggle="collapse"
+                  href="#mobileProducts"
+                  role="button"
+                >
+                  Products
+
+                  <i class="fa-solid fa-chevron-down"></i>
+                </a>
+
+                <div class="collapse" id="mobileProducts">
+                  <!-- ================= Banking ================= -->
+
+                  <div class="mobile-section">
+                    <a
+                      class="nav-link d-flex justify-content-between align-items-center"
+                      data-bs-toggle="collapse"
+                      href="#bankingMenu"
+                    >
+                      Banking
+
+                      <i class="fa-solid fa-chevron-down small-arrow"></i>
+                    </a>
+
+                    <div class="collapse" id="bankingMenu">
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-city"></i>
+                        Business Account
+                      </a>
+
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-hashtag"></i>
+                        USSD
+                      </a>
+
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                        Savings
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- ================= Credit ================= -->
+
+                  <div class="mobile-section">
+                    <a
+                      class="nav-link d-flex justify-content-between align-items-center"
+                      data-bs-toggle="collapse"
+                      href="#creditMenu"
+                    >
+                      Credit
+
+                      <i class="fa-solid fa-chevron-down small-arrow"></i>
+                    </a>
+
+                    <div class="collapse" id="creditMenu">
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-money-bill"></i>
+                        Working Capital Loans
+                      </a>
+
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-wallet"></i>
+                        Overdraft
+                        <small class="smal rounded-pill">Coming Soon</small>
+                      </a>
+
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-credit-card"></i>
+                        Salary Advance
+                        <small class="smal rounded-pill">Coming Soon</small>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- ================= Payments ================= -->
+
+                  <div class="mobile-section">
+                    <a
+                      class="nav-link d-flex justify-content-between align-items-center"
+                      data-bs-toggle="collapse"
+                      href="#paymentMenu"
+                    >
+                      Payments
+
+                      <i class="fa-solid fa-chevron-down small-arrow"></i>
+                    </a>
+
+                    <div class="collapse" id="paymentMenu">
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-building-columns"></i>
+                        POS Terminals
+                      </a>
+
+                      <a href="#" class="mobile-link">
+                        <i class="fa-brands fa-mendeley"></i>
+                        Web Payments (Monnify)
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- ================= Business Management ================= -->
+
+                  <div class="mobile-section">
+                    <a
+                      class="nav-link d-flex justify-content-between align-items-center"
+                      data-bs-toggle="collapse"
+                      href="#managementMenu"
+                    >
+                      Business Management
+
+                      <i class="fa-solid fa-chevron-down small-arrow"></i>
+                    </a>
+
+                    <div class="collapse" id="managementMenu">
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-credit-card"></i>
+                        Expense Cards
+                      </a>
+
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-building"></i>
+                        CAC Registration
+                      </a>
+
+                      <a href="#" class="mobile-link">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        Moniebook (Bookkeeping)
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!-- ================= MOBILE COMPANY ================= -->
+
+              <li class="comm nav-item mobile-company">
+                <a
+                  class="nav-link d-flex justify-content-between align-items-center"
+                  data-bs-toggle="collapse"
+                  href="#mobileCompany"
+                  role="button"
+                >
+                  Company
+
+                  <i class="fa-solid fa-chevron-down"></i>
+                </a>
+
+                <div class="collapse" id="mobileCompany">
+                  <a href="#" class="mobile-link">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                    Culture
+                  </a>
+
+                  <a href="#" class="mobile-link">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Careers
+                  </a>
+
+                  <a href="#" class="mobile-link">
+                    <i class="fa-solid fa-newspaper"></i>
+                    Press
+                  </a>
+                </div>
+              </li>
+              <!-- Products -->
+              <li class="nav-item mobile-dropdown dropdown">
+                <a
+                  class="nav-link dropdown-toggle d-flex align-items-center gap-2"
+                  href="#"
+                  id="productsDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Products
+                </a>
+
+                <div
+                  class="dropdown-menu p-4 shadow border-0 rounded-4 left-menu"
+                >
+                  <div class="item banking-item">
+                    <h5>Banking</h5>
+                    <p>Business and personal banking accounts</p>
+
+                    <div class="right-panel py-lg-1">
+                      <h4 style="color: #0357ee">
+                        <i class="fa-solid fa-city"></i>
+                        Business Account
+                      </h4>
+
+                      <p class="ms-lg-2">
+                        Get a free bank account to power your business.
+                      </p>
+
+                      <h4 class="mt-lg-4">
+                        <i class="fa-solid fa-hashtag"></i>
+                        USSD
+                      </h4>
+
+                      <p class="ms-lg-2">
+                        Dial *5573# for easy offline banking.
+                      </p>
+
+                      <h4 class="mt-lg-4">
+                        <i class="fa-solid fa-piggy-bank"></i>
+                        Savings
+                      </h4>
+
+                      <p class="ms-lg-2">Save and earn up to 17.5% interest.</p>
+                    </div>
+                  </div>
+
+                  <!-- Credit -->
+                  <div class="item credit-item">
+                    <h5>Credit</h5>
+                    <p>Business and individual loans</p>
+
+                    <div class="right-panel banking-panel">
+                      <h4 style="color: #0357ee">
+                        <i class="fa-solid fa-money-bill"></i>
+                        Working Capital Loans
+                      </h4>
+
+                      <p class="ms-lg-2">
+                        Flexible loans that help your business grow.
+                      </p>
+
+                      <h4 class="mt-lg-4">
+                        <i class="fa-solid fa-wallet"></i>
+                        Overdraft
+                        <small class="smal rounded-pill">Coming soon</small>
+                      </h4>
+
+                      <p class="ms-lg-2">
+                        Keep your business going, even when money is low.
+                      </p>
+
+                      <h4 class="mt-lg-4">
+                        <i class="fa-solid fa-credit-card"></i>
+                        Salary Advance
+                        <small class="smal rounded-pill">Coming soon</small>
+                      </h4>
+
+                      <p class="ms-lg-2">
+                        Provide salary advance for your employees.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Payments -->
+                  <div class="item payments-item">
+                    <h5>Payments</h5>
+                    <p>Accept payments from anywhere</p>
+
+                    <div class="right-panel paymet payments-panel">
+                      <h4 style="color: #0357ee">
+                        <i class="fa-solid fa-building-columns"></i>
+                        POS Terminals
+                      </h4>
+
+                      <p class="ms-lg-2 line">
+                        Accept card and transfer payments with the Moniepoint
+                        POS terminal.
+                      </p>
+
+                      <h4 class="mt-lg-4">
+                        <i class="fa-brands fa-mendeley"></i>
+                        Web Payments (Monnify)
+                      </h4>
+
+                      <p class="ms-lg-2">
+                        Collect web payments with ease using Monnify.
+                      </p>
+                    </div>
+                  </div>
+
+                  <!-- Business Management -->
+                  <div class="item management-item">
+                    <h5>Business Management</h5>
+                    <p>Easy business money management & reports</p>
+
+                    <div class="right-panel management-panel">
+                      <h4 style="color: #0357ee">
+                        <i class="fa-solid fa-credit-card"></i>
+                        Expense Cards
+                      </h4>
+
+                      <p class="ms-lg-2">
+                        Get a secure card for your business expenses.
+                      </p>
+
+                      <h4 class="mt-lg-4">
+                        <i class="fa-solid fa-building"></i>
+                        CAC Registration
+                      </h4>
+
+                      <p class="ms-lg-2 line">
+                        Easily register your business name via our banking
+                        dashboard.
+                      </p>
+
+                      <h4 class="mt-lg-4">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        Moniebook (Bookkeeping)
+                      </h4>
+
+                      <p class="ms-lg-2 line">
+                        Manage your business finances with ease.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+
+              <!-- Company -->
+              <li class="nav-item dropdown company-dropdown">
+                <a
+                  class="nav-link dropdown-toggle d-flex align-items-center gap-2"
+                  href="#"
+                  id="companyDropdown"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Company
+                </a>
+
+                <div
+                  class="dropdown-menu company-menu p-4 shadow border-0 rounded-4"
+                >
+                  <div class="company-item">
+                    <div class="company-icon">
+                      <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+
+                    <h5>Culture</h5>
+                  </div>
+
+                  <div class="company-item">
+                    <div class="company-icon">
+                      <i class="fa-solid fa-briefcase"></i>
+                    </div>
+
+                    <h5>Careers</h5>
+                  </div>
+
+                  <div class="company-item">
+                    <div class="company-icon">
+                      <i class="fa-solid fa-newspaper"></i>
+                    </div>
+
+                    <h5>Press</h5>
+                  </div>
+                </div>
+              </li>
+
+              <!-- About -->
+              <li class="nav-item">
+                <a
+                  class="persi py-1 px-2 nav-link rounded-pill mt-lg-1"
+                  href="#"
+                  >About</a
+                >
+              </li>
+
+              <!-- Contact -->
+              <li class="nav-item">
+                <a
+                  class="persi py-1 px-2 nav-link rounded-pill mt-lg-1"
+                  href="#"
+                  >Contact</a
+                >
+              </li>
+
+              <!-- Blog -->
+              <li class="nav-item">
+                <a
+                  class="persi py-1 px-2 nav-link rounded-pill mt-lg-1"
+                  href="#"
+                  >Blog</a
+                >
+              </li>
+            </ul>
           </div>
         </div>
       </nav>
     </header>
-
     <!-- ================= MAIN ================= -->
-
     <main></main>
+    <!-- ================= script ================= -->
+    <script>
+      window.addEventListener("load", () => {
+        const cashbackModal = new bootstrap.Modal(
+          document.getElementById("cashbackModal"),
+        );
 
-    <!-- Bootstrap JS -->
+        cashbackModal.show();
+      });
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
