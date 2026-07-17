@@ -525,11 +525,70 @@
                   >Blog</a
                 >
               </li>
+              <li class="nav-item">
+                <button
+                  class="btn btn-info rounded-4 tko ms-lg-4"
+                  type="submit"
+                >
+                  Sign in<i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </li>
+              <li class="nav-item">
+                <button
+                  type="button"
+                  class="btn position-relative z-3"
+                  data-bs-toggle="modal"
+                  data-bs-target="#exampleModal"
+                >
+                  <img src="./media/nig.svg" alt="" /><i
+                    class="fa-solid fa-angle-down position-absolute text-white mt-1"
+                  ></i>
+                </button>
+              </li>
             </ul>
           </div>
         </div>
       </nav>
     </header>
+    <div
+      class="modal fade col-6 row"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h1 class="modal-title fs-5" id="exampleModalLabel">
+              Select Region/Country
+            </h1>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body gap-2 d-flex flex-column align-items-center">
+            <button type="button" class="btn col-10 mod text-lg-start">
+              <img
+                src="media/images/ken.svg"
+                class="ms-0"
+                width="20"
+                height="20"
+              />
+            </button>
+            <button type="button" class="btn col-10 mod text-lg-start active">
+              <img src="media/images/nig.svg" class="ms-0" />
+            </button>
+            <button type="button" class="btn col-10 mod text-lg-start">
+              <img src="media/images/gb.svg" class="ms-0" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
     <!-- ================= MAIN ================= -->
     <main>
       <section class="hero-section">
@@ -1355,7 +1414,9 @@
           </div>
         </div>
       </section>
+      
     </main>
+    <!--================ FOOTER =================-->
     <footer class="footer" style="background-color: #030b1d">
       <div class="container-fluid">
         <div class="row gy-5 ms-0 d-flex text-center text-md-start">
@@ -1711,7 +1772,7 @@
             </ul>
           </div>
         </div>
-        <p class="legal mt-md-5" style="color: #979b99; font-size: 12.3667px">
+        <p class="legal mt-md-5 bottom-0" style="color: #979b99; font-size: 12.3667px">
           © 2026. Moniepoint is a bank with its services provided by Moniepoint
           MFB Limited and duly licensed by the Central Bank of Nigeria.
           Unauthorised reproduction or redistribution of copyrighted materials
