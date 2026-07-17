@@ -1144,6 +1144,50 @@ body {
   color: #0056b3;
   border-color: #cbd5e1;
 }
+.lastt {
+  margin-bottom: 150px;
+}
+.last-3 {
+  display: flex;
+  gap: 50px;
+}
+.last-3 div {
+  min-height: 200px;
+  border-radius: 10px;
+  margin-left: 25px;
+  margin-top: 100px;
+}
+.last-3 img {
+  height: 60px;
+}
+.sub-div {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-top: -70px;
+}
+.sub-div div {
+  min-height: 200px;
+  background-color: #f8fafd;
+  min-width: 400px;
+  flex-shrink: 0;
+}
+.enjoy-biz {
+  background-image: url("media/images/ctaL.svg");
+  background-color: #0349c7;
+  background-position: center;
+  padding: 40px !important;
+  transform: scaleX(1);
+}
+.enjoy-btn:hover{
+  transform: scale(0.98);
+}
+.enjoy-btn{
+  transform: scale(1);
+}
 /* ===========================
    MOBILE (320px - 426px)
 =========================== */
@@ -1155,6 +1199,12 @@ body {
   }
   .main-1-1 img {
     display: none;
+  }
+  .last-3 {
+    margin-bottom: 50px;
+  }
+  .lastt {
+    flex-direction: row !important;
   }
   /* Policy */
 
