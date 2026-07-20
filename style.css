@@ -29,6 +29,7 @@ body {
   padding: 10px;
   opacity: 1;
 }
+
 .modal-body {
   padding: 34px;
 }
@@ -49,8 +50,8 @@ body {
   width: 100%;
   border: none;
   border-radius: 12px;
-  background-color: #0057ff !important;
-  color: white !important;
+  background-color: #0057ff;
+  color: white;
   padding: 15px;
   font-size: 22px;
   font-weight: bold;
